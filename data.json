@@ -1,0 +1,123 @@
+{
+  "users": {
+    "mani": [
+      "Mani@5432@",
+      "manikantasubbarao36@gmail.com"
+    ],
+    "sai": [
+      "Sai@5432@",
+      "mb6363855034@gmail.com"
+    ],
+    "charan": [
+      "Charan@5432@",
+      "katteracharan@gmail.com"
+    ],
+    "hachi": [
+      "1234567",
+      "katteracharan@gmail.com"
+    ]
+  },
+  "registered": [
+    [
+      "Hair",
+      "White",
+      "01",
+      "charan",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Chair",
+      "Black",
+      "02",
+      "charan",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Tshirt",
+      "White",
+      "03",
+      "mani",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Keys",
+      "brown",
+      "04",
+      "mani",
+      "",
+      "",
+      ""
+    ],
+    [
+      "phone",
+      "black",
+      "05",
+      "hachi",
+      "samsung",
+      "scratch on screen",
+      "black,broken,old"
+    ]
+  ],
+  "items": [
+    [
+      "Chair",
+      "Black",
+      "PVP",
+      4,
+      "charan",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Keys",
+      "Brown",
+      "PVP",
+      4,
+      null,
+      "",
+      "",
+      ""
+    ],
+    [
+      "Cat",
+      "White",
+      "PVP",
+      4,
+      null,
+      "",
+      "",
+      ""
+    ],
+    [
+      "phone",
+      "black",
+      "pvp",
+      5,
+      null,
+      "samsung",
+      "",
+      ""
+    ]
+  ],
+  "requests": [
+    [
+      "Chair",
+      "Black",
+      "PVP",
+      "charan"
+    ],
+    [
+      "Keys",
+      "Brown",
+      "PVP",
+      "mani"
+    ]
+  ]
+}
